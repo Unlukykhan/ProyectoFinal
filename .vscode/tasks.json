@@ -1,0 +1,43 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "type": "shell",
+            "command": "C:/msys64/mingw64/bin/g++.exe",
+            "args": [
+                "-g",
+                "-std=c++17",
+                "${workspaceFolder}/src/main.cpp",
+                "${workspaceFolder}/src/Application.cpp",
+                "${workspaceFolder}/src/ROM.cpp",
+                "${workspaceFolder}/src/Button.cpp",
+                "${workspaceFolder}/src/TextRenderer.cpp",
+                "${workspaceFolder}/src/InputManager.cpp",
+                "${workspaceFolder}/src/ROMManager.cpp",
+                "${workspaceFolder}/src/MenuScreen.cpp",
+                "${workspaceFolder}/src/MD5.cpp",
+                "${workspaceFolder}/src/USBDetector.cpp",
+                "-I${workspaceFolder}/include",
+                "-IC:/msys64/mingw64/include",
+                "-IC:/msys64/mingw64/include/SDL2",
+                "-LC:/msys64/mingw64/lib",
+                "-lmingw32",
+                "-lSDL2main",
+                "-lSDL2",
+                "-lSDL2_image",
+                "-lSDL2_mixer",
+                "-lSDL2_ttf",
+                "-lstdc++fs",
+                "-ladvapi32",
+                "-o",
+                "${workspaceFolder}/build/retro-console.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}

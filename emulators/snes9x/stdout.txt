@@ -1,0 +1,6 @@
+Reading config file C:\Users\Usuario\Desktop\InterfazGrafica\emulators\snes9x\snes9x.conf.
+Saving	config file	C:\Users\Usuario\Desktop\InterfazGrafica\emulators\snes9x\snes9x.conf
+No ROM file header found.
+Map_LoROMMap
+"THE LEGEND OF ZELDA" [checksum ok] LoROM, 8Mbits, ROM+RAM+BAT, NTSC, SRAM:64Kbits, ID:$__0, CRC32:777AAC2F
+Saving	config file	C:\Users\Usuario\Desktop\InterfazGrafica\emulators\snes9x\snes9x.conf
